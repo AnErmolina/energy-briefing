@@ -1,0 +1,2622 @@
+{
+  "updated_at": "2026-12-17T12:17:53.412Z",
+  "metrics": [
+    {
+      "id": "renewables",
+      "title": "Renewable energy share",
+      "category": "Energy transition",
+      "description": "Share of renewables in gross final energy consumption (SHARES methodology).",
+      "unit": "%",
+      "regions": {
+        "NL": {
+          "value": 22.865,
+          "period": "2025",
+          "status": "Source data retrieved",
+          "source": "Eurostat",
+          "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_ren/default/table?lang=en",
+          "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_ind_ren?nrg_bal=REN&unit=PC&geo=NL&lastTimePeriod=8",
+          "checked_at": "2026-12-17T12:17:53.412Z",
+          "last_attempt": "2026-12-17T12:17:53.412Z",
+          "last_success": "2026-12-17T12:17:53.412Z",
+          "source_updated_at": "2026-12-11T23:00:00+0100",
+          "flags": "No flag supplied",
+          "history": [
+            {
+              "period": "2018",
+              "value": 7.394,
+              "flags": ""
+            },
+            {
+              "period": "2019",
+              "value": 8.886,
+              "flags": ""
+            },
+            {
+              "period": "2020",
+              "value": 13.999,
+              "flags": ""
+            },
+            {
+              "period": "2021",
+              "value": 13.117,
+              "flags": ""
+            },
+            {
+              "period": "2022",
+              "value": 15.291,
+              "flags": ""
+            },
+            {
+              "period": "2023",
+              "value": 17.588,
+              "flags": ""
+            },
+            {
+              "period": "2024",
+              "value": 20.18,
+              "flags": ""
+            },
+            {
+              "period": "2025",
+              "value": 22.865,
+              "flags": ""
+            }
+          ],
+          "qa": "Selection, unit conversion, heuristic age threshold and numeric validity checked. No independent source comparison performed. ",
+          "raw_value": 22.865
+        },
+        "EU": {
+          "value": 26.697,
+          "period": "2025",
+          "status": "Source data retrieved",
+          "source": "Eurostat",
+          "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_ren/default/table?lang=en",
+          "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_ind_ren?nrg_bal=REN&unit=PC&geo=EU27_2020&lastTimePeriod=8",
+          "checked_at": "2026-12-17T12:17:53.412Z",
+          "last_attempt": "2026-12-17T12:17:53.412Z",
+          "last_success": "2026-12-17T12:17:53.412Z",
+          "source_updated_at": "2026-12-11T23:00:00+0100",
+          "flags": "No flag supplied",
+          "history": [
+            {
+              "period": "2018",
+              "value": 19.096,
+              "flags": ""
+            },
+            {
+              "period": "2019",
+              "value": 19.887,
+              "flags": ""
+            },
+            {
+              "period": "2020",
+              "value": 22.038,
+              "flags": ""
+            },
+            {
+              "period": "2021",
+              "value": 21.897,
+              "flags": ""
+            },
+            {
+              "period": "2022",
+              "value": 23.003,
+              "flags": ""
+            },
+            {
+              "period": "2023",
+              "value": 24.579,
+              "flags": ""
+            },
+            {
+              "period": "2024",
+              "value": 25.241,
+              "flags": ""
+            },
+            {
+              "period": "2025",
+              "value": 26.697,
+              "flags": ""
+            }
+          ],
+          "qa": "Selection, unit conversion, heuristic age threshold and numeric validity checked. No independent source comparison performed. ",
+          "raw_value": 26.697
+        }
+      }
+    },
+    {
+      "id": "dependency",
+      "title": "Energy import dependency",
+      "category": "Energy security",
+      "description": "Net energy imports as a share of gross available energy; values can be negative or exceed 100%.",
+      "unit": "%",
+      "regions": {
+        "NL": {
+          "value": 72.903,
+          "period": "2025",
+          "status": "Source data retrieved",
+          "source": "Eurostat",
+          "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_id/default/table?lang=en",
+          "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_ind_id?siec=TOTAL&unit=PC&geo=NL&lastTimePeriod=8",
+          "checked_at": "2026-12-17T12:17:53.412Z",
+          "last_attempt": "2026-12-17T12:17:53.412Z",
+          "last_success": "2026-12-17T12:17:53.412Z",
+          "source_updated_at": "2026-12-11T23:00:00+0100",
+          "flags": "No flag supplied",
+          "history": [
+            {
+              "period": "2018",
+              "value": 59.52,
+              "flags": ""
+            },
+            {
+              "period": "2019",
+              "value": 64.302,
+              "flags": ""
+            },
+            {
+              "period": "2020",
+              "value": 68.026,
+              "flags": ""
+            },
+            {
+              "period": "2021",
+              "value": 58.451,
+              "flags": ""
+            },
+            {
+              "period": "2022",
+              "value": 80.298,
+              "flags": ""
+            },
+            {
+              "period": "2023",
+              "value": 70.812,
+              "flags": ""
+            },
+            {
+              "period": "2024",
+              "value": 70.59,
+              "flags": ""
+            },
+            {
+              "period": "2025",
+              "value": 72.903,
+              "flags": ""
+            }
+          ],
+          "qa": "Selection, unit conversion, heuristic age threshold and numeric validity checked. No independent source comparison performed. ",
+          "raw_value": 72.903
+        },
+        "EU": {
+          "value": 56.711,
+          "period": "2025",
+          "status": "Source data retrieved",
+          "source": "Eurostat",
+          "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_id/default/table?lang=en",
+          "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_ind_id?siec=TOTAL&unit=PC&geo=EU27_2020&lastTimePeriod=8",
+          "checked_at": "2026-12-17T12:17:53.412Z",
+          "last_attempt": "2026-12-17T12:17:53.412Z",
+          "last_success": "2026-12-17T12:17:53.412Z",
+          "source_updated_at": "2026-12-11T23:00:00+0100",
+          "flags": "No flag supplied",
+          "history": [
+            {
+              "period": "2018",
+              "value": 58.129,
+              "flags": ""
+            },
+            {
+              "period": "2019",
+              "value": 60.501,
+              "flags": ""
+            },
+            {
+              "period": "2020",
+              "value": 57.489,
+              "flags": ""
+            },
+            {
+              "period": "2021",
+              "value": 55.512,
+              "flags": ""
+            },
+            {
+              "period": "2022",
+              "value": 62.511,
+              "flags": ""
+            },
+            {
+              "period": "2023",
+              "value": 58.357,
+              "flags": ""
+            },
+            {
+              "period": "2024",
+              "value": 56.765,
+              "flags": ""
+            },
+            {
+              "period": "2025",
+              "value": 56.711,
+              "flags": ""
+            }
+          ],
+          "qa": "Selection, unit conversion, heuristic age threshold and numeric validity checked. No independent source comparison performed. ",
+          "raw_value": 56.711
+        }
+      }
+    },
+    {
+      "id": "price",
+      "title": "Household electricity price",
+      "category": "Prices",
+      "description": "Households using 2,500–4,999 kWh per year; all taxes and levies included; half-year average.",
+      "unit": "cents/kWh",
+      "regions": {
+        "NL": {
+          "value": 24.4,
+          "period": "2026-S1",
+          "status": "Source data retrieved",
+          "source": "Eurostat",
+          "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en",
+          "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_pc_204?siec=E7000&nrg_cons=KWH2500-4999&unit=KWH&tax=I_TAX&currency=EUR&geo=NL&lastTimePeriod=8",
+          "checked_at": "2026-12-17T12:17:53.412Z",
+          "last_attempt": "2026-12-17T12:17:53.412Z",
+          "last_success": "2026-12-17T12:17:53.412Z",
+          "source_updated_at": "2026-10-19T23:00:00+0200",
+          "flags": "No flag supplied",
+          "history": [
+            {
+              "period": "2022-S2",
+              "value": 14.18,
+              "flags": ""
+            },
+            {
+              "period": "2023-S1",
+              "value": 35.72,
+              "flags": ""
+            },
+            {
+              "period": "2023-S2",
+              "value": 24.86,
+              "flags": ""
+            },
+            {
+              "period": "2024-S1",
+              "value": 25.29,
+              "flags": ""
+            },
+            {
+              "period": "2024-S2",
+              "value": 21.77,
+              "flags": ""
+            },
+            {
+              "period": "2025-S1",
+              "value": 23.85,
+              "flags": ""
+            },
+            {
+              "period": "2025-S2",
+              "value": 25.51,
+              "flags": ""
+            },
+            {
+              "period": "2026-S1",
+              "value": 24.4,
+              "flags": ""
+            }
+          ],
+          "qa": "Selection, unit conversion, heuristic age threshold and numeric validity checked. No independent source comparison performed. ",
+          "raw_value": 0.244
+        },
+        "EU": {
+          "value": 28.32,
+          "period": "2026-S1",
+          "status": "Source data retrieved",
+          "source": "Eurostat",
+          "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en",
+          "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_pc_204?siec=E7000&nrg_cons=KWH2500-4999&unit=KWH&tax=I_TAX&currency=EUR&geo=EU27_2020&lastTimePeriod=8",
+          "checked_at": "2026-12-17T12:17:53.412Z",
+          "last_attempt": "2026-12-17T12:17:53.412Z",
+          "last_success": "2026-12-17T12:17:53.412Z",
+          "source_updated_at": "2026-10-19T23:00:00+0200",
+          "flags": "No flag supplied",
+          "history": [
+            {
+              "period": "2022-S2",
+              "value": 27.68,
+              "flags": ""
+            },
+            {
+              "period": "2023-S1",
+              "value": 28.87,
+              "flags": ""
+            },
+            {
+              "period": "2023-S2",
+              "value": 28.47,
+              "flags": ""
+            },
+            {
+              "period": "2024-S1",
+              "value": 29.16,
+              "flags": ""
+            },
+            {
+              "period": "2024-S2",
+              "value": 28.87,
+              "flags": ""
+            },
+            {
+              "period": "2025-S1",
+              "value": 28.79,
+              "flags": ""
+            },
+            {
+              "period": "2025-S2",
+              "value": 28.96,
+              "flags": ""
+            },
+            {
+              "period": "2026-S1",
+              "value": 28.32,
+              "flags": ""
+            }
+          ],
+          "qa": "Selection, unit conversion, heuristic age threshold and numeric validity checked. No independent source comparison performed. ",
+          "raw_value": 0.2832
+        }
+      }
+    },
+    {
+      "id": "demand",
+      "title": "Electricity inland demand",
+      "category": "Electricity",
+      "description": "Annual inland electricity demand according to the energy balance, not household use alone.",
+      "unit": "TWh",
+      "regions": {
+        "NL": {
+          "value": 115.77366,
+          "period": "2025",
+          "status": "Warning",
+          "source": "Eurostat",
+          "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_e/default/table?lang=en",
+          "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_cb_e?nrg_bal=ID&siec=E7000&unit=GWH&geo=NL&lastTimePeriod=8",
+          "checked_at": "2026-12-17T12:17:53.412Z",
+          "last_attempt": "2026-12-17T12:17:53.412Z",
+          "last_success": "2026-12-17T12:17:53.412Z",
+          "source_updated_at": "2026-12-16T23:00:00+0100",
+          "flags": "p",
+          "history": [
+            {
+              "period": "2018",
+              "value": 118.81074,
+              "flags": ""
+            },
+            {
+              "period": "2019",
+              "value": 118.71687,
+              "flags": ""
+            },
+            {
+              "period": "2020",
+              "value": 117.17847,
+              "flags": ""
+            },
+            {
+              "period": "2021",
+              "value": 118.17176,
+              "flags": ""
+            },
+            {
+              "period": "2022",
+              "value": 112.93082,
+              "flags": ""
+            },
+            {
+              "period": "2023",
+              "value": 112.06922,
+              "flags": ""
+            },
+            {
+              "period": "2024",
+              "value": 114.30109,
+              "flags": ""
+            },
+            {
+              "period": "2025",
+              "value": 115.77366,
+              "flags": "p"
+            }
+          ],
+          "qa": "Selection, unit conversion, heuristic age threshold and numeric validity checked. No independent source comparison performed. Eurostat observation flags: p (p = provisional; e = estimated; other flags: see source metadata).",
+          "raw_value": 115773.656
+        },
+        "EU": {
+          "value": 2640.96274,
+          "period": "2024",
+          "status": "Warning",
+          "source": "Eurostat",
+          "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_e/default/table?lang=en",
+          "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_cb_e?nrg_bal=ID&siec=E7000&unit=GWH&geo=EU27_2020&lastTimePeriod=8",
+          "checked_at": "2026-12-17T12:17:53.412Z",
+          "last_attempt": "2026-12-17T12:17:53.412Z",
+          "last_success": "2026-12-17T12:17:53.412Z",
+          "source_updated_at": "2026-12-16T23:00:00+0100",
+          "flags": "No flag supplied",
+          "history": [
+            {
+              "period": "2018",
+              "value": 2773.04202,
+              "flags": ""
+            },
+            {
+              "period": "2019",
+              "value": 2741.40017,
+              "flags": ""
+            },
+            {
+              "period": "2020",
+              "value": 2640.31012,
+              "flags": ""
+            },
+            {
+              "period": "2021",
+              "value": 2755.7475,
+              "flags": ""
+            },
+            {
+              "period": "2022",
+              "value": 2664.08428,
+              "flags": ""
+            },
+            {
+              "period": "2023",
+              "value": 2596.6776,
+              "flags": ""
+            },
+            {
+              "period": "2024",
+              "value": 2640.96274,
+              "flags": ""
+            }
+          ],
+          "qa": "Selection, unit conversion, heuristic age threshold and numeric validity checked. No independent source comparison performed. More recent periods have no published numeric observation for this selection.",
+          "raw_value": 2640962.743
+        }
+      }
+    },
+    {
+      "id": "imports",
+      "title": "Electricity imports",
+      "category": "Electricity",
+      "description": "Annual gross imports of electricity. EU aggregate may include trade between member countries; it is not external EU trade.",
+      "unit": "TWh",
+      "regions": {
+        "NL": {
+          "value": 16.30666,
+          "period": "2025",
+          "status": "Warning",
+          "source": "Eurostat",
+          "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_e/default/table?lang=en",
+          "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_cb_e?nrg_bal=IMP&siec=E7000&unit=GWH&geo=NL&lastTimePeriod=8",
+          "checked_at": "2026-12-17T12:17:53.412Z",
+          "last_attempt": "2026-12-17T12:17:53.412Z",
+          "last_success": "2026-12-17T12:17:53.412Z",
+          "source_updated_at": "2026-12-16T23:00:00+0100",
+          "flags": "p",
+          "history": [
+            {
+              "period": "2018",
+              "value": 26.75459,
+              "flags": ""
+            },
+            {
+              "period": "2019",
+              "value": 20.40285,
+              "flags": ""
+            },
+            {
+              "period": "2020",
+              "value": 19.77328,
+              "flags": ""
+            },
+            {
+              "period": "2021",
+              "value": 20.8854,
+              "flags": ""
+            },
+            {
+              "period": "2022",
+              "value": 18.54445,
+              "flags": ""
+            },
+            {
+              "period": "2023",
+              "value": 19.54661,
+              "flags": ""
+            },
+            {
+              "period": "2024",
+              "value": 20.02812,
+              "flags": ""
+            },
+            {
+              "period": "2025",
+              "value": 16.30666,
+              "flags": "p"
+            }
+          ],
+          "qa": "Selection, unit conversion, heuristic age threshold and numeric validity checked. No independent source comparison performed. Eurostat observation flags: p (p = provisional; e = estimated; other flags: see source metadata).",
+          "raw_value": 16306.658
+        },
+        "EU": {
+          "value": null,
+          "period": null,
+          "status": "Unavailable",
+          "source": "Eurostat",
+          "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_e/default/table?lang=en",
+          "checked_at": "2026-12-17T12:17:53.412Z",
+          "last_attempt": "2026-12-17T12:17:53.412Z",
+          "last_success": null,
+          "flags": "",
+          "history": [],
+          "qa": "EU aggregate trade scope is not verified; no value displayed."
+        }
+      }
+    },
+    {
+      "id": "exports",
+      "title": "Electricity exports",
+      "category": "Electricity",
+      "description": "Annual gross exports of electricity. EU aggregate may include trade between member countries; it is not external EU trade.",
+      "unit": "TWh",
+      "regions": {
+        "NL": {
+          "value": 30.35471,
+          "period": "2025",
+          "status": "Warning",
+          "source": "Eurostat",
+          "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_e/default/table?lang=en",
+          "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_cb_e?nrg_bal=EXP&siec=E7000&unit=GWH&geo=NL&lastTimePeriod=8",
+          "checked_at": "2026-12-17T12:17:53.412Z",
+          "last_attempt": "2026-12-17T12:17:53.412Z",
+          "last_success": "2026-12-17T12:17:53.412Z",
+          "source_updated_at": "2026-12-16T23:00:00+0100",
+          "flags": "p",
+          "history": [
+            {
+              "period": "2018",
+              "value": 18.78466,
+              "flags": ""
+            },
+            {
+              "period": "2019",
+              "value": 19.54762,
+              "flags": ""
+            },
+            {
+              "period": "2020",
+              "value": 22.43283,
+              "flags": ""
+            },
+            {
+              "period": "2021",
+              "value": 20.63245,
+              "flags": ""
+            },
+            {
+              "period": "2022",
+              "value": 22.81085,
+              "flags": ""
+            },
+            {
+              "period": "2023",
+              "value": 25.20614,
+              "flags": ""
+            },
+            {
+              "period": "2024",
+              "value": 24.24896,
+              "flags": ""
+            },
+            {
+              "period": "2025",
+              "value": 30.35471,
+              "flags": "p"
+            }
+          ],
+          "qa": "Selection, unit conversion, heuristic age threshold and numeric validity checked. No independent source comparison performed. Eurostat observation flags: p (p = provisional; e = estimated; other flags: see source metadata).",
+          "raw_value": 30354.713
+        },
+        "EU": {
+          "value": null,
+          "period": null,
+          "status": "Unavailable",
+          "source": "Eurostat",
+          "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_e/default/table?lang=en",
+          "checked_at": "2026-12-17T12:17:53.412Z",
+          "last_attempt": "2026-12-17T12:17:53.412Z",
+          "last_success": null,
+          "flags": "",
+          "history": [],
+          "qa": "EU aggregate trade scope is not verified; no value displayed."
+        }
+      }
+    },
+    {
+      "id": "gridloss",
+      "title": "Electricity network losses",
+      "category": "Networks",
+      "description": "Reported electricity transmission and distribution losses; not a measure of network congestion. Latest observations may lag other indicators.",
+      "unit": "TWh",
+      "regions": {
+        "NL": {
+          "value": 4.71,
+          "period": "2024",
+          "status": "Warning",
+          "source": "Eurostat",
+          "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_e/default/table?lang=en",
+          "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_cb_e?nrg_bal=LOSS&siec=E7000&unit=GWH&geo=NL&lastTimePeriod=8",
+          "checked_at": "2026-12-17T12:17:53.412Z",
+          "last_attempt": "2026-12-17T12:17:53.412Z",
+          "last_success": "2026-12-17T12:17:53.412Z",
+          "source_updated_at": "2026-12-16T23:00:00+0100",
+          "flags": "No flag supplied",
+          "history": [
+            {
+              "period": "2018",
+              "value": 5.33382,
+              "flags": ""
+            },
+            {
+              "period": "2019",
+              "value": 5.05861,
+              "flags": ""
+            },
+            {
+              "period": "2020",
+              "value": 4.74441,
+              "flags": ""
+            },
+            {
+              "period": "2021",
+              "value": 4.797,
+              "flags": ""
+            },
+            {
+              "period": "2022",
+              "value": 4.86853,
+              "flags": ""
+            },
+            {
+              "period": "2023",
+              "value": 5.02822,
+              "flags": ""
+            },
+            {
+              "period": "2024",
+              "value": 4.71,
+              "flags": ""
+            }
+          ],
+          "qa": "Selection, unit conversion, heuristic age threshold and numeric validity checked. No independent source comparison performed. More recent periods have no published numeric observation for this selection.",
+          "raw_value": 4710
+        },
+        "EU": {
+          "value": 176.61417,
+          "period": "2024",
+          "status": "Warning",
+          "source": "Eurostat",
+          "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_e/default/table?lang=en",
+          "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_cb_e?nrg_bal=LOSS&siec=E7000&unit=GWH&geo=EU27_2020&lastTimePeriod=8",
+          "checked_at": "2026-12-17T12:17:53.412Z",
+          "last_attempt": "2026-12-17T12:17:53.412Z",
+          "last_success": "2026-12-17T12:17:53.412Z",
+          "source_updated_at": "2026-12-16T23:00:00+0100",
+          "flags": "No flag supplied",
+          "history": [
+            {
+              "period": "2018",
+              "value": 182.97319,
+              "flags": ""
+            },
+            {
+              "period": "2019",
+              "value": 178.94042,
+              "flags": ""
+            },
+            {
+              "period": "2020",
+              "value": 175.58376,
+              "flags": ""
+            },
+            {
+              "period": "2021",
+              "value": 183.45315,
+              "flags": ""
+            },
+            {
+              "period": "2022",
+              "value": 176.52479,
+              "flags": ""
+            },
+            {
+              "period": "2023",
+              "value": 175.86836,
+              "flags": ""
+            },
+            {
+              "period": "2024",
+              "value": 176.61417,
+              "flags": ""
+            }
+          ],
+          "qa": "Selection, unit conversion, heuristic age threshold and numeric validity checked. No independent source comparison performed. More recent periods have no published numeric observation for this selection.",
+          "raw_value": 176614.174
+        }
+      }
+    },
+    {
+      "id": "generation",
+      "title": "Gross electricity generation",
+      "category": "Electricity",
+      "description": "Total annual gross electricity production across energy sources.",
+      "unit": "TWh",
+      "regions": {
+        "NL": {
+          "value": 136.19816,
+          "period": "2025",
+          "status": "Warning",
+          "source": "Eurostat",
+          "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_peh/default/table?lang=en",
+          "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_bal_peh?nrg_bal=GEP&siec=TOTAL&unit=GWH&geo=NL&lastTimePeriod=8",
+          "checked_at": "2026-12-17T12:17:53.412Z",
+          "last_attempt": "2026-12-17T12:17:53.412Z",
+          "last_success": "2026-12-17T12:17:53.412Z",
+          "source_updated_at": "2026-12-10T23:00:00+0100",
+          "flags": "No flag supplied",
+          "history": [
+            {
+              "period": "2018",
+              "value": 114.37971,
+              "flags": ""
+            },
+            {
+              "period": "2019",
+              "value": 121.408,
+              "flags": ""
+            },
+            {
+              "period": "2020",
+              "value": 123.27813,
+              "flags": ""
+            },
+            {
+              "period": "2021",
+              "value": 122.16924,
+              "flags": ""
+            },
+            {
+              "period": "2022",
+              "value": 121.58467,
+              "flags": ""
+            },
+            {
+              "period": "2023",
+              "value": 121.63945,
+              "flags": ""
+            },
+            {
+              "period": "2024",
+              "value": 124.15783,
+              "flags": ""
+            },
+            {
+              "period": "2025",
+              "value": 136.19816,
+              "flags": ""
+            }
+          ],
+          "qa": "Selection, unit conversion, heuristic age threshold and numeric validity checked. No independent source comparison performed.  Component sum check: passed (122.347 versus 136.198 TWh; tolerance 0.136). CBS comparison for 2025: 136.198 TWh; consistent within 1 GWh. Sources may share national primary data; this is not an independent audit. Comparison with Eurostat nrg_cb_e: 135.365009 TWh in 2025, DISCREPANCY; dataset updated 2026-12-16T23:00:00+0100. Observation flags: p (p = provisional; e = estimated). These datasets are related, not independent. Cause of difference not established.",
+          "raw_value": 136198.159,
+          "comparison": {
+            "source": "CBS",
+            "source_url": "https://www.cbs.nl/en-gb/figures/detail/86266ENG",
+            "api_url": "https://opendata.cbs.nl/ODataApi/odata/86266ENG/TypedDataSet?%24filter=CentralDecentralProduction+eq+%27E007022%27+and+EnergyCommodities+eq+%27T001027%27+and+Periods+eq+%272025JJ00%27",
+            "period": "2025",
+            "value": 136.198,
+            "unit": "TWh",
+            "difference": 0.00015999999999394277,
+            "checked_at": "2026-12-17T12:17:53.412Z",
+            "result": "Consistent within 1 GWh"
+          },
+          "dataset_comparison": {
+            "source": "Eurostat nrg_cb_e",
+            "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_e/default/table?lang=en",
+            "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_cb_e?nrg_bal=GEP&siec=E7000&unit=GWH&geo=NL&time=2025",
+            "period": "2025",
+            "value": 135.365009,
+            "unit": "TWh",
+            "difference": 0.8331510000000151,
+            "flags": "p",
+            "source_updated_at": "2026-12-16T23:00:00+0100",
+            "result": "Discrepancy",
+            "checked_at": "2026-12-17T12:17:53.412Z"
+          }
+        },
+        "EU": {
+          "value": 2873.82098,
+          "period": "2025",
+          "status": "Warning",
+          "source": "Eurostat",
+          "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_peh/default/table?lang=en",
+          "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_bal_peh?nrg_bal=GEP&siec=TOTAL&unit=GWH&geo=EU27_2020&lastTimePeriod=8",
+          "checked_at": "2026-12-17T12:17:53.412Z",
+          "last_attempt": "2026-12-17T12:17:53.412Z",
+          "last_success": "2026-12-17T12:17:53.412Z",
+          "source_updated_at": "2026-12-10T23:00:00+0100",
+          "flags": "No flag supplied",
+          "history": [
+            {
+              "period": "2018",
+              "value": 2941.28301,
+              "flags": ""
+            },
+            {
+              "period": "2019",
+              "value": 2904.99188,
+              "flags": ""
+            },
+            {
+              "period": "2020",
+              "value": 2786.99535,
+              "flags": ""
+            },
+            {
+              "period": "2021",
+              "value": 2912.54703,
+              "flags": ""
+            },
+            {
+              "period": "2022",
+              "value": 2823.47463,
+              "flags": ""
+            },
+            {
+              "period": "2023",
+              "value": 2759.87798,
+              "flags": ""
+            },
+            {
+              "period": "2024",
+              "value": 2819.35153,
+              "flags": ""
+            },
+            {
+              "period": "2025",
+              "value": 2873.82098,
+              "flags": ""
+            }
+          ],
+          "qa": "Selection, unit conversion, heuristic age threshold and numeric validity checked. No independent source comparison performed.  Component sum check: passed (2255.614 versus 2873.821 TWh; tolerance 2.874). Eurostat dataset comparison unavailable: Matching period or value unavailable.",
+          "raw_value": 2873820.975,
+          "dataset_comparison": {
+            "result": "Comparison unavailable",
+            "error": "Matching period or value unavailable",
+            "checked_at": "2026-12-17T12:17:53.412Z"
+          }
+        }
+      }
+    },
+    {
+      "id": "wind",
+      "title": "Wind electricity generation",
+      "category": "Electricity mix",
+      "description": "Annual gross electricity production from wind.",
+      "unit": "TWh",
+      "regions": {
+        "NL": {
+          "value": 32.88496,
+          "period": "2025",
+          "status": "Source data retrieved",
+          "source": "Eurostat",
+          "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_peh/default/table?lang=en",
+          "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_bal_peh?nrg_bal=GEP&siec=RA300&unit=GWH&geo=NL&lastTimePeriod=8",
+          "checked_at": "2026-12-17T12:17:53.412Z",
+          "last_attempt": "2026-12-17T12:17:53.412Z",
+          "last_success": "2026-12-17T12:17:53.412Z",
+          "source_updated_at": "2026-12-10T23:00:00+0100",
+          "flags": "No flag supplied",
+          "history": [
+            {
+              "period": "2018",
+              "value": 10.54851,
+              "flags": ""
+            },
+            {
+              "period": "2019",
+              "value": 11.50793,
+              "flags": ""
+            },
+            {
+              "period": "2020",
+              "value": 15.27773,
+              "flags": ""
+            },
+            {
+              "period": "2021",
+              "value": 18.12336,
+              "flags": ""
+            },
+            {
+              "period": "2022",
+              "value": 21.56597,
+              "flags": ""
+            },
+            {
+              "period": "2023",
+              "value": 29.63414,
+              "flags": ""
+            },
+            {
+              "period": "2024",
+              "value": 33.51919,
+              "flags": ""
+            },
+            {
+              "period": "2025",
+              "value": 32.88496,
+              "flags": ""
+            }
+          ],
+          "qa": "Selection, unit conversion, heuristic age threshold and numeric validity checked. No independent source comparison performed.  Component sum check: passed (122.347 versus 136.198 TWh; tolerance 0.136).",
+          "raw_value": 32884.958
+        },
+        "EU": {
+          "value": 481.80745,
+          "period": "2025",
+          "status": "Source data retrieved",
+          "source": "Eurostat",
+          "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_peh/default/table?lang=en",
+          "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_bal_peh?nrg_bal=GEP&siec=RA300&unit=GWH&geo=EU27_2020&lastTimePeriod=8",
+          "checked_at": "2026-12-17T12:17:53.412Z",
+          "last_attempt": "2026-12-17T12:17:53.412Z",
+          "last_success": "2026-12-17T12:17:53.412Z",
+          "source_updated_at": "2026-12-10T23:00:00+0100",
+          "flags": "No flag supplied",
+          "history": [
+            {
+              "period": "2018",
+              "value": 321.3423,
+              "flags": ""
+            },
+            {
+              "period": "2019",
+              "value": 368.02009,
+              "flags": ""
+            },
+            {
+              "period": "2020",
+              "value": 398.83567,
+              "flags": ""
+            },
+            {
+              "period": "2021",
+              "value": 387.53278,
+              "flags": ""
+            },
+            {
+              "period": "2022",
+              "value": 422.64539,
+              "flags": ""
+            },
+            {
+              "period": "2023",
+              "value": 480.45078,
+              "flags": ""
+            },
+            {
+              "period": "2024",
+              "value": 490.92336,
+              "flags": ""
+            },
+            {
+              "period": "2025",
+              "value": 481.80745,
+              "flags": ""
+            }
+          ],
+          "qa": "Selection, unit conversion, heuristic age threshold and numeric validity checked. No independent source comparison performed.  Component sum check: passed (2255.614 versus 2873.821 TWh; tolerance 2.874).",
+          "raw_value": 481807.451
+        }
+      }
+    },
+    {
+      "id": "solar",
+      "title": "Solar photovoltaic generation",
+      "category": "Electricity mix",
+      "description": "Annual gross electricity production from solar photovoltaics.",
+      "unit": "TWh",
+      "regions": {
+        "NL": {
+          "value": 25.81266,
+          "period": "2025",
+          "status": "Source data retrieved",
+          "source": "Eurostat",
+          "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_peh/default/table?lang=en",
+          "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_bal_peh?nrg_bal=GEP&siec=RA420&unit=GWH&geo=NL&lastTimePeriod=8",
+          "checked_at": "2026-12-17T12:17:53.412Z",
+          "last_attempt": "2026-12-17T12:17:53.412Z",
+          "last_success": "2026-12-17T12:17:53.412Z",
+          "source_updated_at": "2026-12-10T23:00:00+0100",
+          "flags": "No flag supplied",
+          "history": [
+            {
+              "period": "2018",
+              "value": 3.70779,
+              "flags": ""
+            },
+            {
+              "period": "2019",
+              "value": 5.39941,
+              "flags": ""
+            },
+            {
+              "period": "2020",
+              "value": 8.56701,
+              "flags": ""
+            },
+            {
+              "period": "2021",
+              "value": 11.30387,
+              "flags": ""
+            },
+            {
+              "period": "2022",
+              "value": 16.65885,
+              "flags": ""
+            },
+            {
+              "period": "2023",
+              "value": 19.60719,
+              "flags": ""
+            },
+            {
+              "period": "2024",
+              "value": 21.94169,
+              "flags": ""
+            },
+            {
+              "period": "2025",
+              "value": 25.81266,
+              "flags": ""
+            }
+          ],
+          "qa": "Selection, unit conversion, heuristic age threshold and numeric validity checked. No independent source comparison performed.  Component sum check: passed (122.347 versus 136.198 TWh; tolerance 0.136).",
+          "raw_value": 25812.663
+        },
+        "EU": {
+          "value": 368.45684,
+          "period": "2025",
+          "status": "Source data retrieved",
+          "source": "Eurostat",
+          "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_peh/default/table?lang=en",
+          "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_bal_peh?nrg_bal=GEP&siec=RA420&unit=GWH&geo=EU27_2020&lastTimePeriod=8",
+          "checked_at": "2026-12-17T12:17:53.412Z",
+          "last_attempt": "2026-12-17T12:17:53.412Z",
+          "last_success": "2026-12-17T12:17:53.412Z",
+          "source_updated_at": "2026-12-10T23:00:00+0100",
+          "flags": "No flag supplied",
+          "history": [
+            {
+              "period": "2018",
+              "value": 105.63579,
+              "flags": ""
+            },
+            {
+              "period": "2019",
+              "value": 115.0809,
+              "flags": ""
+            },
+            {
+              "period": "2020",
+              "value": 136.50071,
+              "flags": ""
+            },
+            {
+              "period": "2021",
+              "value": 155.13072,
+              "flags": ""
+            },
+            {
+              "period": "2022",
+              "value": 205.88097,
+              "flags": ""
+            },
+            {
+              "period": "2023",
+              "value": 248.65302,
+              "flags": ""
+            },
+            {
+              "period": "2024",
+              "value": 303.86763,
+              "flags": ""
+            },
+            {
+              "period": "2025",
+              "value": 368.45684,
+              "flags": ""
+            }
+          ],
+          "qa": "Selection, unit conversion, heuristic age threshold and numeric validity checked. No independent source comparison performed.  Component sum check: passed (2255.614 versus 2873.821 TWh; tolerance 2.874).",
+          "raw_value": 368456.841
+        }
+      }
+    },
+    {
+      "id": "gasgen",
+      "title": "Gas electricity generation",
+      "category": "Electricity mix",
+      "description": "Annual gross electricity production from natural gas.",
+      "unit": "TWh",
+      "regions": {
+        "NL": {
+          "value": 49.45528,
+          "period": "2025",
+          "status": "Source data retrieved",
+          "source": "Eurostat",
+          "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_peh/default/table?lang=en",
+          "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_bal_peh?nrg_bal=GEP&siec=G3000&unit=GWH&geo=NL&lastTimePeriod=8",
+          "checked_at": "2026-12-17T12:17:53.412Z",
+          "last_attempt": "2026-12-17T12:17:53.412Z",
+          "last_success": "2026-12-17T12:17:53.412Z",
+          "source_updated_at": "2026-12-10T23:00:00+0100",
+          "flags": "No flag supplied",
+          "history": [
+            {
+              "period": "2018",
+              "value": 57.63006,
+              "flags": ""
+            },
+            {
+              "period": "2019",
+              "value": 70.71937,
+              "flags": ""
+            },
+            {
+              "period": "2020",
+              "value": 72.52408,
+              "flags": ""
+            },
+            {
+              "period": "2021",
+              "value": 56.68938,
+              "flags": ""
+            },
+            {
+              "period": "2022",
+              "value": 47.7452,
+              "flags": ""
+            },
+            {
+              "period": "2023",
+              "value": 46.08906,
+              "flags": ""
+            },
+            {
+              "period": "2024",
+              "value": 44.35108,
+              "flags": ""
+            },
+            {
+              "period": "2025",
+              "value": 49.45528,
+              "flags": ""
+            }
+          ],
+          "qa": "Selection, unit conversion, heuristic age threshold and numeric validity checked. No independent source comparison performed.  Component sum check: passed (122.347 versus 136.198 TWh; tolerance 0.136).",
+          "raw_value": 49455.275
+        },
+        "EU": {
+          "value": 486.54388,
+          "period": "2025",
+          "status": "Source data retrieved",
+          "source": "Eurostat",
+          "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_peh/default/table?lang=en",
+          "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_bal_peh?nrg_bal=GEP&siec=G3000&unit=GWH&geo=EU27_2020&lastTimePeriod=8",
+          "checked_at": "2026-12-17T12:17:53.412Z",
+          "last_attempt": "2026-12-17T12:17:53.412Z",
+          "last_success": "2026-12-17T12:17:53.412Z",
+          "source_updated_at": "2026-12-10T23:00:00+0100",
+          "flags": "No flag supplied",
+          "history": [
+            {
+              "period": "2018",
+              "value": 490.72842,
+              "flags": ""
+            },
+            {
+              "period": "2019",
+              "value": 569.299,
+              "flags": ""
+            },
+            {
+              "period": "2020",
+              "value": 560.92836,
+              "flags": ""
+            },
+            {
+              "period": "2021",
+              "value": 553.69454,
+              "flags": ""
+            },
+            {
+              "period": "2022",
+              "value": 538.32562,
+              "flags": ""
+            },
+            {
+              "period": "2023",
+              "value": 462.53444,
+              "flags": ""
+            },
+            {
+              "period": "2024",
+              "value": 439.00551,
+              "flags": ""
+            },
+            {
+              "period": "2025",
+              "value": 486.54388,
+              "flags": ""
+            }
+          ],
+          "qa": "Selection, unit conversion, heuristic age threshold and numeric validity checked. No independent source comparison performed.  Component sum check: passed (2255.614 versus 2873.821 TWh; tolerance 2.874).",
+          "raw_value": 486543.877
+        }
+      }
+    },
+    {
+      "id": "coalgen",
+      "title": "Solid fossil electricity generation",
+      "category": "Electricity mix",
+      "description": "Annual gross electricity production from solid fossil fuels.",
+      "unit": "TWh",
+      "regions": {
+        "NL": {
+          "value": 10.17767,
+          "period": "2025",
+          "status": "Source data retrieved",
+          "source": "Eurostat",
+          "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_peh/default/table?lang=en",
+          "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_bal_peh?nrg_bal=GEP&siec=C0000X0350-0370&unit=GWH&geo=NL&lastTimePeriod=8",
+          "checked_at": "2026-12-17T12:17:53.412Z",
+          "last_attempt": "2026-12-17T12:17:53.412Z",
+          "last_success": "2026-12-17T12:17:53.412Z",
+          "source_updated_at": "2026-12-10T23:00:00+0100",
+          "flags": "No flag supplied",
+          "history": [
+            {
+              "period": "2018",
+              "value": 27.57779,
+              "flags": ""
+            },
+            {
+              "period": "2019",
+              "value": 17.69363,
+              "flags": ""
+            },
+            {
+              "period": "2020",
+              "value": 7.61725,
+              "flags": ""
+            },
+            {
+              "period": "2021",
+              "value": 14.59985,
+              "flags": ""
+            },
+            {
+              "period": "2022",
+              "value": 14.8022,
+              "flags": ""
+            },
+            {
+              "period": "2023",
+              "value": 8.71175,
+              "flags": ""
+            },
+            {
+              "period": "2024",
+              "value": 7.46701,
+              "flags": ""
+            },
+            {
+              "period": "2025",
+              "value": 10.17767,
+              "flags": ""
+            }
+          ],
+          "qa": "Selection, unit conversion, heuristic age threshold and numeric validity checked. No independent source comparison performed.  Component sum check: passed (122.347 versus 136.198 TWh; tolerance 0.136).",
+          "raw_value": 10177.674
+        },
+        "EU": {
+          "value": 265.36224,
+          "period": "2025",
+          "status": "Source data retrieved",
+          "source": "Eurostat",
+          "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_peh/default/table?lang=en",
+          "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_bal_peh?nrg_bal=GEP&siec=C0000X0350-0370&unit=GWH&geo=EU27_2020&lastTimePeriod=8",
+          "checked_at": "2026-12-17T12:17:53.412Z",
+          "last_attempt": "2026-12-17T12:17:53.412Z",
+          "last_success": "2026-12-17T12:17:53.412Z",
+          "source_updated_at": "2026-12-10T23:00:00+0100",
+          "flags": "No flag supplied",
+          "history": [
+            {
+              "period": "2018",
+              "value": 595.61503,
+              "flags": ""
+            },
+            {
+              "period": "2019",
+              "value": 450.91179,
+              "flags": ""
+            },
+            {
+              "period": "2020",
+              "value": 352.41696,
+              "flags": ""
+            },
+            {
+              "period": "2021",
+              "value": 419.18288,
+              "flags": ""
+            },
+            {
+              "period": "2022",
+              "value": 448.55561,
+              "flags": ""
+            },
+            {
+              "period": "2023",
+              "value": 318.69139,
+              "flags": ""
+            },
+            {
+              "period": "2024",
+              "value": 271.32276,
+              "flags": ""
+            },
+            {
+              "period": "2025",
+              "value": 265.36224,
+              "flags": ""
+            }
+          ],
+          "qa": "Selection, unit conversion, heuristic age threshold and numeric validity checked. No independent source comparison performed.  Component sum check: passed (2255.614 versus 2873.821 TWh; tolerance 2.874).",
+          "raw_value": 265362.237
+        }
+      }
+    },
+    {
+      "id": "gasdemand",
+      "title": "Natural gas consumption",
+      "category": "Gas",
+      "description": "Monthly observed inland consumption in energy units, using gross calorific value.",
+      "unit": "TWh",
+      "regions": {
+        "NL": {
+          "value": 19.93913,
+          "period": "2026-10",
+          "status": "Warning",
+          "source": "Eurostat",
+          "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_gasm/default/table?lang=en",
+          "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_cb_gasm?nrg_bal=IC_OBS&siec=G3000&unit=TJ_GCV&geo=NL&lastTimePeriod=8",
+          "checked_at": "2026-12-17T12:17:53.412Z",
+          "last_attempt": "2026-12-17T12:17:53.412Z",
+          "last_success": "2026-12-17T12:17:53.412Z",
+          "source_updated_at": "2026-12-17T11:00:00+0100",
+          "flags": "No flag supplied",
+          "history": [
+            {
+              "period": "2026-04",
+              "value": 20.58697,
+              "flags": ""
+            },
+            {
+              "period": "2026-05",
+              "value": 19.52809,
+              "flags": ""
+            },
+            {
+              "period": "2026-06",
+              "value": 16.09355,
+              "flags": ""
+            },
+            {
+              "period": "2026-07",
+              "value": 15.1523,
+              "flags": ""
+            },
+            {
+              "period": "2026-08",
+              "value": 16.26358,
+              "flags": ""
+            },
+            {
+              "period": "2026-09",
+              "value": 16.21022,
+              "flags": ""
+            },
+            {
+              "period": "2026-10",
+              "value": 19.93913,
+              "flags": ""
+            }
+          ],
+          "qa": "Selection, unit conversion, heuristic age threshold and numeric validity checked. No independent source comparison performed. More recent periods have no published numeric observation for this selection.",
+          "raw_value": 71780.855
+        },
+        "EU": {
+          "value": 200.9007,
+          "period": "2026-09",
+          "status": "Warning",
+          "source": "Eurostat",
+          "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_gasm/default/table?lang=en",
+          "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_cb_gasm?nrg_bal=IC_OBS&siec=G3000&unit=TJ_GCV&geo=EU27_2020&lastTimePeriod=8",
+          "checked_at": "2026-12-17T12:17:53.412Z",
+          "last_attempt": "2026-12-17T12:17:53.412Z",
+          "last_success": "2026-12-17T12:17:53.412Z",
+          "source_updated_at": "2026-12-17T11:00:00+0100",
+          "flags": "No flag supplied",
+          "history": [
+            {
+              "period": "2026-04",
+              "value": 255.11977,
+              "flags": ""
+            },
+            {
+              "period": "2026-05",
+              "value": 212.09062,
+              "flags": ""
+            },
+            {
+              "period": "2026-06",
+              "value": 188.157,
+              "flags": ""
+            },
+            {
+              "period": "2026-07",
+              "value": 196.28935,
+              "flags": ""
+            },
+            {
+              "period": "2026-08",
+              "value": 161.52041,
+              "flags": ""
+            },
+            {
+              "period": "2026-09",
+              "value": 200.9007,
+              "flags": ""
+            }
+          ],
+          "qa": "Selection, unit conversion, heuristic age threshold and numeric validity checked. No independent source comparison performed. More recent periods have no published numeric observation for this selection.",
+          "raw_value": 723242.524
+        }
+      }
+    },
+    {
+      "id": "nuclear",
+      "title": "Nuclear electricity generation",
+      "category": "Electricity mix",
+      "description": "Annual gross electricity production from nuclear heat.",
+      "unit": "TWh",
+      "regions": {
+        "NL": {
+          "value": 4.01626,
+          "period": "2025",
+          "status": "Source data retrieved",
+          "source": "Eurostat",
+          "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_peh/default/table?lang=en",
+          "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_bal_peh?nrg_bal=GEP&siec=N900H&unit=GWH&geo=NL&lastTimePeriod=8",
+          "checked_at": "2026-12-17T12:17:53.412Z",
+          "last_attempt": "2026-12-17T12:17:53.412Z",
+          "last_success": "2026-12-17T12:17:53.412Z",
+          "source_updated_at": "2026-12-10T23:00:00+0100",
+          "flags": "No flag supplied",
+          "history": [
+            {
+              "period": "2018",
+              "value": 3.51477,
+              "flags": ""
+            },
+            {
+              "period": "2019",
+              "value": 3.90975,
+              "flags": ""
+            },
+            {
+              "period": "2020",
+              "value": 4.08736,
+              "flags": ""
+            },
+            {
+              "period": "2021",
+              "value": 3.82796,
+              "flags": ""
+            },
+            {
+              "period": "2022",
+              "value": 4.15631,
+              "flags": ""
+            },
+            {
+              "period": "2023",
+              "value": 3.98529,
+              "flags": ""
+            },
+            {
+              "period": "2024",
+              "value": 3.57359,
+              "flags": ""
+            },
+            {
+              "period": "2025",
+              "value": 4.01626,
+              "flags": ""
+            }
+          ],
+          "qa": "Selection, unit conversion, heuristic age threshold and numeric validity checked. No independent source comparison performed.  Component sum check: passed (122.347 versus 136.198 TWh; tolerance 0.136).",
+          "raw_value": 4016.261
+        },
+        "EU": {
+          "value": 653.44359,
+          "period": "2025",
+          "status": "Source data retrieved",
+          "source": "Eurostat",
+          "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_peh/default/table?lang=en",
+          "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_bal_peh?nrg_bal=GEP&siec=N900H&unit=GWH&geo=EU27_2020&lastTimePeriod=8",
+          "checked_at": "2026-12-17T12:17:53.412Z",
+          "last_attempt": "2026-12-17T12:17:53.412Z",
+          "last_success": "2026-12-17T12:17:53.412Z",
+          "source_updated_at": "2026-12-10T23:00:00+0100",
+          "flags": "No flag supplied",
+          "history": [
+            {
+              "period": "2018",
+              "value": 761.94305,
+              "flags": ""
+            },
+            {
+              "period": "2019",
+              "value": 765.33786,
+              "flags": ""
+            },
+            {
+              "period": "2020",
+              "value": 683.51215,
+              "flags": ""
+            },
+            {
+              "period": "2021",
+              "value": 731.70079,
+              "flags": ""
+            },
+            {
+              "period": "2022",
+              "value": 609.2555,
+              "flags": ""
+            },
+            {
+              "period": "2023",
+              "value": 619.60131,
+              "flags": ""
+            },
+            {
+              "period": "2024",
+              "value": 649.54584,
+              "flags": ""
+            },
+            {
+              "period": "2025",
+              "value": 653.44359,
+              "flags": ""
+            }
+          ],
+          "qa": "Selection, unit conversion, heuristic age threshold and numeric validity checked. No independent source comparison performed.  Component sum check: passed (2255.614 versus 2873.821 TWh; tolerance 2.874).",
+          "raw_value": 653443.59
+        }
+      }
+    },
+    {
+      "id": "windcapacity",
+      "title": "Wind capacity",
+      "category": "Capacity",
+      "description": "Net maximum electrical capacity of wind installations at year end.",
+      "unit": "GW",
+      "regions": {
+        "NL": {
+          "value": 11.70232,
+          "period": "2024",
+          "status": "Warning",
+          "source": "Eurostat",
+          "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_inf_epc/default/table?lang=en",
+          "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_inf_epc?siec=RA300&plant_tec=CAP_NET_ELC&operator=TOTAL&unit=MW&geo=NL&lastTimePeriod=8",
+          "checked_at": "2026-12-17T12:17:53.412Z",
+          "last_attempt": "2026-12-17T12:17:53.412Z",
+          "last_success": "2026-12-17T12:17:53.412Z",
+          "source_updated_at": "2026-12-16T23:00:00+0100",
+          "flags": "No flag supplied",
+          "history": [
+            {
+              "period": "2018",
+              "value": 4.39311,
+              "flags": ""
+            },
+            {
+              "period": "2019",
+              "value": 4.48416,
+              "flags": ""
+            },
+            {
+              "period": "2020",
+              "value": 6.64787,
+              "flags": ""
+            },
+            {
+              "period": "2021",
+              "value": 7.64552,
+              "flags": ""
+            },
+            {
+              "period": "2022",
+              "value": 8.70011,
+              "flags": ""
+            },
+            {
+              "period": "2023",
+              "value": 10.80162,
+              "flags": ""
+            },
+            {
+              "period": "2024",
+              "value": 11.70232,
+              "flags": ""
+            }
+          ],
+          "qa": "Selection, unit conversion, heuristic age threshold and numeric validity checked. No independent source comparison performed. More recent periods have no published numeric observation for this selection.",
+          "raw_value": 11702.318
+        },
+        "EU": {
+          "value": 231.14618,
+          "period": "2024",
+          "status": "Warning",
+          "source": "Eurostat",
+          "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_inf_epc/default/table?lang=en",
+          "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_inf_epc?siec=RA300&plant_tec=CAP_NET_ELC&operator=TOTAL&unit=MW&geo=EU27_2020&lastTimePeriod=8",
+          "checked_at": "2026-12-17T12:17:53.412Z",
+          "last_attempt": "2026-12-17T12:17:53.412Z",
+          "last_success": "2026-12-17T12:17:53.412Z",
+          "source_updated_at": "2026-12-16T23:00:00+0100",
+          "flags": "No flag supplied",
+          "history": [
+            {
+              "period": "2018",
+              "value": 157.21248,
+              "flags": ""
+            },
+            {
+              "period": "2019",
+              "value": 167.1573,
+              "flags": ""
+            },
+            {
+              "period": "2020",
+              "value": 176.99183,
+              "flags": ""
+            },
+            {
+              "period": "2021",
+              "value": 187.82539,
+              "flags": ""
+            },
+            {
+              "period": "2022",
+              "value": 203.70865,
+              "flags": ""
+            },
+            {
+              "period": "2023",
+              "value": 218.85765,
+              "flags": ""
+            },
+            {
+              "period": "2024",
+              "value": 231.14618,
+              "flags": ""
+            }
+          ],
+          "qa": "Selection, unit conversion, heuristic age threshold and numeric validity checked. No independent source comparison performed. More recent periods have no published numeric observation for this selection.",
+          "raw_value": 231146.179
+        }
+      }
+    },
+    {
+      "id": "solarcapacity",
+      "title": "Solar photovoltaic capacity",
+      "category": "Capacity",
+      "description": "Net maximum electrical capacity of solar photovoltaic installations.",
+      "unit": "GW",
+      "regions": {
+        "NL": {
+          "value": 24.77166,
+          "period": "2024",
+          "status": "Warning",
+          "source": "Eurostat",
+          "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_inf_epc/default/table?lang=en",
+          "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_inf_epc?siec=RA420&plant_tec=CAP_NET_ELC&operator=TOTAL&unit=MW&geo=NL&lastTimePeriod=8",
+          "checked_at": "2026-12-17T12:17:53.412Z",
+          "last_attempt": "2026-12-17T12:17:53.412Z",
+          "last_success": "2026-12-17T12:17:53.412Z",
+          "source_updated_at": "2026-12-16T23:00:00+0100",
+          "flags": "No flag supplied",
+          "history": [
+            {
+              "period": "2018",
+              "value": 4.608,
+              "flags": ""
+            },
+            {
+              "period": "2019",
+              "value": 7.22759,
+              "flags": ""
+            },
+            {
+              "period": "2020",
+              "value": 11.11002,
+              "flags": ""
+            },
+            {
+              "period": "2021",
+              "value": 14.82288,
+              "flags": ""
+            },
+            {
+              "period": "2022",
+              "value": 17.35646,
+              "flags": ""
+            },
+            {
+              "period": "2023",
+              "value": 21.95664,
+              "flags": ""
+            },
+            {
+              "period": "2024",
+              "value": 24.77166,
+              "flags": ""
+            }
+          ],
+          "qa": "Selection, unit conversion, heuristic age threshold and numeric validity checked. No independent source comparison performed. More recent periods have no published numeric observation for this selection.",
+          "raw_value": 24771.661
+        },
+        "EU": {
+          "value": 309.49907,
+          "period": "2024",
+          "status": "Warning",
+          "source": "Eurostat",
+          "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_inf_epc/default/table?lang=en",
+          "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_inf_epc?siec=RA420&plant_tec=CAP_NET_ELC&operator=TOTAL&unit=MW&geo=EU27_2020&lastTimePeriod=8",
+          "checked_at": "2026-12-17T12:17:53.412Z",
+          "last_attempt": "2026-12-17T12:17:53.412Z",
+          "last_success": "2026-12-17T12:17:53.412Z",
+          "source_updated_at": "2026-12-16T23:00:00+0100",
+          "flags": "No flag supplied",
+          "history": [
+            {
+              "period": "2018",
+              "value": 100.60996,
+              "flags": ""
+            },
+            {
+              "period": "2019",
+              "value": 116.47647,
+              "flags": ""
+            },
+            {
+              "period": "2020",
+              "value": 134.41687,
+              "flags": ""
+            },
+            {
+              "period": "2021",
+              "value": 160.25489,
+              "flags": ""
+            },
+            {
+              "period": "2022",
+              "value": 193.51982,
+              "flags": ""
+            },
+            {
+              "period": "2023",
+              "value": 247.32203,
+              "flags": ""
+            },
+            {
+              "period": "2024",
+              "value": 309.49907,
+              "flags": ""
+            }
+          ],
+          "qa": "Selection, unit conversion, heuristic age threshold and numeric validity checked. No independent source comparison performed. More recent periods have no published numeric observation for this selection.",
+          "raw_value": 309499.071
+        }
+      }
+    },
+    {
+      "id": "totalcapacity",
+      "title": "Total installed capacity",
+      "category": "Capacity",
+      "description": "Net maximum electrical capacity across all categories.",
+      "unit": "GW",
+      "regions": {
+        "NL": {
+          "value": 62.18423,
+          "period": "2024",
+          "status": "Warning",
+          "source": "Eurostat",
+          "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_inf_epc/default/table?lang=en",
+          "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_inf_epc?siec=TOTAL&plant_tec=CAP_NET_ELC&operator=TOTAL&unit=MW&geo=NL&lastTimePeriod=8",
+          "checked_at": "2026-12-17T12:17:53.412Z",
+          "last_attempt": "2026-12-17T12:17:53.412Z",
+          "last_success": "2026-12-17T12:17:53.412Z",
+          "source_updated_at": "2026-12-16T23:00:00+0100",
+          "flags": "No flag supplied",
+          "history": [
+            {
+              "period": "2018",
+              "value": 34.80491,
+              "flags": ""
+            },
+            {
+              "period": "2019",
+              "value": 36.84543,
+              "flags": ""
+            },
+            {
+              "period": "2020",
+              "value": 42.97491,
+              "flags": ""
+            },
+            {
+              "period": "2021",
+              "value": 47.73111,
+              "flags": ""
+            },
+            {
+              "period": "2022",
+              "value": 51.53061,
+              "flags": ""
+            },
+            {
+              "period": "2023",
+              "value": 58.29811,
+              "flags": ""
+            },
+            {
+              "period": "2024",
+              "value": 62.18423,
+              "flags": ""
+            }
+          ],
+          "qa": "Selection, unit conversion, heuristic age threshold and numeric validity checked. No independent source comparison performed. More recent periods have no published numeric observation for this selection.",
+          "raw_value": 62184.229
+        },
+        "EU": {
+          "value": 1173.23512,
+          "period": "2024",
+          "status": "Warning",
+          "source": "Eurostat",
+          "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_inf_epc/default/table?lang=en",
+          "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_inf_epc?siec=TOTAL&plant_tec=CAP_NET_ELC&operator=TOTAL&unit=MW&geo=EU27_2020&lastTimePeriod=8",
+          "checked_at": "2026-12-17T12:17:53.412Z",
+          "last_attempt": "2026-12-17T12:17:53.412Z",
+          "last_success": "2026-12-17T12:17:53.412Z",
+          "source_updated_at": "2026-12-16T23:00:00+0100",
+          "flags": "No flag supplied",
+          "history": [
+            {
+              "period": "2018",
+              "value": 927.23103,
+              "flags": ""
+            },
+            {
+              "period": "2019",
+              "value": 944.19628,
+              "flags": ""
+            },
+            {
+              "period": "2020",
+              "value": 962.49594,
+              "flags": ""
+            },
+            {
+              "period": "2021",
+              "value": 931.92456,
+              "flags": ""
+            },
+            {
+              "period": "2022",
+              "value": 1040.35628,
+              "flags": ""
+            },
+            {
+              "period": "2023",
+              "value": 1111.65985,
+              "flags": ""
+            },
+            {
+              "period": "2024",
+              "value": 1173.23512,
+              "flags": ""
+            }
+          ],
+          "qa": "Selection, unit conversion, heuristic age threshold and numeric validity checked. No independent source comparison performed. More recent periods have no published numeric observation for this selection.",
+          "raw_value": 1173235.116
+        }
+      }
+    },
+    {
+      "id": "investment",
+      "title": "Electricity, gas and steam investment",
+      "category": "Investment",
+      "description": "Gross fixed capital formation by electricity, gas, steam and air conditioning supply businesses (NACE D), current prices; excludes other energy industries and is not all investment in energy assets.",
+      "unit": "€ billion",
+      "regions": {
+        "NL": {
+          "value": 11.931,
+          "period": "2025",
+          "status": "Source data retrieved",
+          "source": "Eurostat",
+          "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_a64_p5/default/table?lang=en",
+          "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_p5?unit=CP_MEUR&nace_r2=D&asset10=N11G&na_item=P51G&geo=NL&lastTimePeriod=8",
+          "checked_at": "2026-12-17T12:17:53.412Z",
+          "last_attempt": "2026-12-17T12:17:53.412Z",
+          "last_success": "2026-12-17T12:17:53.412Z",
+          "source_updated_at": "2026-12-10T23:00:00+0100",
+          "flags": "No flag supplied",
+          "history": [
+            {
+              "period": "2018",
+              "value": 6.538,
+              "flags": ""
+            },
+            {
+              "period": "2019",
+              "value": 6.374,
+              "flags": ""
+            },
+            {
+              "period": "2020",
+              "value": 7.944,
+              "flags": ""
+            },
+            {
+              "period": "2021",
+              "value": 8.156,
+              "flags": ""
+            },
+            {
+              "period": "2022",
+              "value": 10.162,
+              "flags": ""
+            },
+            {
+              "period": "2023",
+              "value": 11.573,
+              "flags": ""
+            },
+            {
+              "period": "2024",
+              "value": 11.349,
+              "flags": ""
+            },
+            {
+              "period": "2025",
+              "value": 11.931,
+              "flags": ""
+            }
+          ],
+          "qa": "Selection, unit conversion, heuristic age threshold and numeric validity checked. No independent source comparison performed. ",
+          "raw_value": 11931
+        },
+        "EU": {
+          "value": 153.3461,
+          "period": "2023",
+          "status": "Warning",
+          "source": "Eurostat",
+          "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_a64_p5/default/table?lang=en",
+          "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_p5?unit=CP_MEUR&nace_r2=D&asset10=N11G&na_item=P51G&geo=EU27_2020&lastTimePeriod=8",
+          "checked_at": "2026-12-17T12:17:53.412Z",
+          "last_attempt": "2026-12-17T12:17:53.412Z",
+          "last_success": "2026-12-17T12:17:53.412Z",
+          "source_updated_at": "2026-12-10T23:00:00+0100",
+          "flags": "No flag supplied",
+          "history": [
+            {
+              "period": "2018",
+              "value": 94.7581,
+              "flags": ""
+            },
+            {
+              "period": "2019",
+              "value": 102.6162,
+              "flags": ""
+            },
+            {
+              "period": "2020",
+              "value": 102.6544,
+              "flags": ""
+            },
+            {
+              "period": "2021",
+              "value": 111.3624,
+              "flags": ""
+            },
+            {
+              "period": "2022",
+              "value": 130.661,
+              "flags": ""
+            },
+            {
+              "period": "2023",
+              "value": 153.3461,
+              "flags": ""
+            }
+          ],
+          "qa": "Selection, unit conversion, heuristic age threshold and numeric validity checked. No independent source comparison performed. Period exceeds heuristic age threshold; check the official release schedule. More recent periods have no published numeric observation for this selection.",
+          "raw_value": 153346.1
+        }
+      }
+    },
+    {
+      "id": "emissions",
+      "title": "Energy sector greenhouse gas emissions",
+      "category": "Emissions",
+      "description": "Energy category under greenhouse gas inventories, including fuel combustion and fugitive emissions; CO₂ equivalent.",
+      "unit": "Mt CO₂e",
+      "regions": {
+        "NL": {
+          "value": 106.1166,
+          "period": "2024",
+          "status": "Source data retrieved",
+          "source": "Eurostat",
+          "source_url": "https://ec.europa.eu/eurostat/databrowser/view/env_air_gge/default/table?lang=en",
+          "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/env_air_gge?unit=MIO_T&airpol=GHG&src_crf=CRF1&geo=NL&lastTimePeriod=8",
+          "checked_at": "2026-12-17T12:17:53.412Z",
+          "last_attempt": "2026-12-17T12:17:53.412Z",
+          "last_success": "2026-12-17T12:17:53.412Z",
+          "source_updated_at": "2026-06-02T23:00:00+0200",
+          "flags": "No flag supplied",
+          "history": [
+            {
+              "period": "2017",
+              "value": 151.81658,
+              "flags": ""
+            },
+            {
+              "period": "2018",
+              "value": 147.20401,
+              "flags": ""
+            },
+            {
+              "period": "2019",
+              "value": 142.95793,
+              "flags": ""
+            },
+            {
+              "period": "2020",
+              "value": 126.6444,
+              "flags": ""
+            },
+            {
+              "period": "2021",
+              "value": 130.1589,
+              "flags": ""
+            },
+            {
+              "period": "2022",
+              "value": 117.55243,
+              "flags": ""
+            },
+            {
+              "period": "2023",
+              "value": 108.10471,
+              "flags": ""
+            },
+            {
+              "period": "2024",
+              "value": 106.1166,
+              "flags": ""
+            }
+          ],
+          "qa": "Selection, unit conversion, heuristic age threshold and numeric validity checked. No independent source comparison performed. ",
+          "raw_value": 106.1166
+        },
+        "EU": {
+          "value": 2283.21296,
+          "period": "2024",
+          "status": "Source data retrieved",
+          "source": "Eurostat",
+          "source_url": "https://ec.europa.eu/eurostat/databrowser/view/env_air_gge/default/table?lang=en",
+          "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/env_air_gge?unit=MIO_T&airpol=GHG&src_crf=CRF1&geo=EU27_2020&lastTimePeriod=8",
+          "checked_at": "2026-12-17T12:17:53.412Z",
+          "last_attempt": "2026-12-17T12:17:53.412Z",
+          "last_success": "2026-12-17T12:17:53.412Z",
+          "source_updated_at": "2026-06-02T23:00:00+0200",
+          "flags": "No flag supplied",
+          "history": [
+            {
+              "period": "2017",
+              "value": 2960.83021,
+              "flags": ""
+            },
+            {
+              "period": "2018",
+              "value": 2886.78222,
+              "flags": ""
+            },
+            {
+              "period": "2019",
+              "value": 2745.01873,
+              "flags": ""
+            },
+            {
+              "period": "2020",
+              "value": 2474.18667,
+              "flags": ""
+            },
+            {
+              "period": "2021",
+              "value": 2639.45159,
+              "flags": ""
+            },
+            {
+              "period": "2022",
+              "value": 2588.15805,
+              "flags": ""
+            },
+            {
+              "period": "2023",
+              "value": 2345.39552,
+              "flags": ""
+            },
+            {
+              "period": "2024",
+              "value": 2283.21296,
+              "flags": ""
+            }
+          ],
+          "qa": "Selection, unit conversion, heuristic age threshold and numeric validity checked. No independent source comparison performed. ",
+          "raw_value": 2283.21296
+        }
+      }
+    },
+    {
+      "id": "grid",
+      "title": "Electricity network congestion",
+      "category": "Networks",
+      "unit": "",
+      "description": "A comparable official network congestion indicator for NL and the EU has not yet been verified.",
+      "regions": {
+        "NL": {
+          "value": null,
+          "period": null,
+          "status": "Unavailable",
+          "source": "Not selected",
+          "source_url": "https://ec.europa.eu/eurostat/web/energy",
+          "checked_at": "2026-12-17T12:17:53.412Z",
+          "last_attempt": "2026-12-17T12:17:53.412Z",
+          "last_success": null,
+          "flags": "",
+          "history": [],
+          "qa": "A comparable official network congestion indicator for NL and the EU has not yet been verified."
+        },
+        "EU": {
+          "value": null,
+          "period": null,
+          "status": "Unavailable",
+          "source": "Not selected",
+          "source_url": "https://ec.europa.eu/eurostat/web/energy",
+          "checked_at": "2026-12-17T12:17:53.412Z",
+          "last_attempt": "2026-12-17T12:17:53.412Z",
+          "last_success": null,
+          "flags": "",
+          "history": [],
+          "qa": "A comparable official network congestion indicator for NL and the EU has not yet been verified."
+        }
+      }
+    }
+  ],
+  "mix": {
+    "NL": {
+      "generation": {
+        "period": "2025",
+        "total": 136.19816,
+        "unit": "TWh",
+        "items": [
+          {
+            "key": "wind",
+            "label": "Wind",
+            "value": 32.88496,
+            "share": 24.144937053481488,
+            "period": "2025",
+            "status": "Warning",
+            "notes": " Denominator has a source discrepancy or other warning; see total checks.",
+            "source": "Eurostat",
+            "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_peh/default/table?lang=en",
+            "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_bal_peh?nrg_bal=GEP&siec=RA300&unit=GWH&geo=NL&lastTimePeriod=8",
+            "last_success": "2026-12-17T12:17:53.412Z",
+            "checked_at": "2026-12-17T12:17:53.412Z"
+          },
+          {
+            "key": "solar",
+            "label": "Solar PV",
+            "value": 25.81266,
+            "share": 18.952282468426887,
+            "period": "2025",
+            "status": "Warning",
+            "notes": " Denominator has a source discrepancy or other warning; see total checks.",
+            "source": "Eurostat",
+            "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_peh/default/table?lang=en",
+            "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_bal_peh?nrg_bal=GEP&siec=RA420&unit=GWH&geo=NL&lastTimePeriod=8",
+            "last_success": "2026-12-17T12:17:53.412Z",
+            "checked_at": "2026-12-17T12:17:53.412Z"
+          },
+          {
+            "key": "gas",
+            "label": "Natural gas",
+            "value": 49.45528,
+            "share": 36.311268815966386,
+            "period": "2025",
+            "status": "Warning",
+            "notes": " Denominator has a source discrepancy or other warning; see total checks.",
+            "source": "Eurostat",
+            "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_peh/default/table?lang=en",
+            "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_bal_peh?nrg_bal=GEP&siec=G3000&unit=GWH&geo=NL&lastTimePeriod=8",
+            "last_success": "2026-12-17T12:17:53.412Z",
+            "checked_at": "2026-12-17T12:17:53.412Z"
+          },
+          {
+            "key": "coal",
+            "label": "Solid fossil fuels",
+            "value": 10.17767,
+            "share": 7.472692729475934,
+            "period": "2025",
+            "status": "Warning",
+            "notes": " Denominator has a source discrepancy or other warning; see total checks.",
+            "source": "Eurostat",
+            "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_peh/default/table?lang=en",
+            "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_bal_peh?nrg_bal=GEP&siec=C0000X0350-0370&unit=GWH&geo=NL&lastTimePeriod=8",
+            "last_success": "2026-12-17T12:17:53.412Z",
+            "checked_at": "2026-12-17T12:17:53.412Z"
+          },
+          {
+            "key": "nuclear",
+            "label": "Nuclear",
+            "value": 4.01626,
+            "share": 2.94883572582772,
+            "period": "2025",
+            "status": "Warning",
+            "notes": " Denominator has a source discrepancy or other warning; see total checks.",
+            "source": "Eurostat",
+            "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_peh/default/table?lang=en",
+            "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_bal_peh?nrg_bal=GEP&siec=N900H&unit=GWH&geo=NL&lastTimePeriod=8",
+            "last_success": "2026-12-17T12:17:53.412Z",
+            "checked_at": "2026-12-17T12:17:53.412Z"
+          },
+          {
+            "key": "other",
+            "label": "Other",
+            "value": 13.85132999999999,
+            "share": 10.169983206821582,
+            "status": "Warning",
+            "notes": "Residual after the listed categories; includes all other sources."
+          }
+        ],
+        "source": "Eurostat",
+        "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_peh/default/table?lang=en",
+        "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_bal_peh?nrg_bal=GEP&siec=TOTAL&unit=GWH&geo=NL&lastTimePeriod=8",
+        "checked_at": "2026-12-17T12:17:53.412Z",
+        "last_success": "2026-12-17T12:17:53.412Z",
+        "status": "Warning",
+        "notes": "Gross generation by source; solar is photovoltaic and coal is solid fossil fuels. Selection, unit conversion, heuristic age threshold and numeric validity checked. No independent source comparison performed.  Component sum check: passed (122.347 versus 136.198 TWh; tolerance 0.136). CBS comparison for 2025: 136.198 TWh; consistent within 1 GWh. Sources may share national primary data; this is not an independent audit. Comparison with Eurostat nrg_cb_e: 135.365009 TWh in 2025, DISCREPANCY; dataset updated 2026-12-16T23:00:00+0100. Observation flags: p (p = provisional; e = estimated). These datasets are related, not independent. Cause of difference not established."
+      },
+      "capacity": {
+        "period": "2024",
+        "total": 62.18423,
+        "unit": "GW",
+        "items": [
+          {
+            "key": "wind",
+            "label": "Wind",
+            "value": 11.70232,
+            "share": 18.81879055188108,
+            "period": "2024",
+            "status": "Warning",
+            "notes": " Denominator has a source discrepancy or other warning; see total checks.",
+            "source": "Eurostat",
+            "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_inf_epc/default/table?lang=en",
+            "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_inf_epc?siec=RA300&plant_tec=CAP_NET_ELC&operator=TOTAL&unit=MW&geo=NL&lastTimePeriod=8",
+            "last_success": "2026-12-17T12:17:53.412Z",
+            "checked_at": "2026-12-17T12:17:53.412Z"
+          },
+          {
+            "key": "solar",
+            "label": "Solar PV",
+            "value": 24.77166,
+            "share": 39.835919814396675,
+            "period": "2024",
+            "status": "Warning",
+            "notes": " Denominator has a source discrepancy or other warning; see total checks.",
+            "source": "Eurostat",
+            "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_inf_epc/default/table?lang=en",
+            "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_inf_epc?siec=RA420&plant_tec=CAP_NET_ELC&operator=TOTAL&unit=MW&geo=NL&lastTimePeriod=8",
+            "last_success": "2026-12-17T12:17:53.412Z",
+            "checked_at": "2026-12-17T12:17:53.412Z"
+          },
+          {
+            "key": "gas",
+            "label": "Natural gas",
+            "value": null,
+            "share": null,
+            "period": null,
+            "status": "Unavailable",
+            "notes": "Fuel-firing capability and multi-fuel plants prevent a comparable breakdown. Denominator has a source discrepancy or other warning; see total checks.",
+            "source": "",
+            "source_url": "",
+            "api_url": "",
+            "last_success": null,
+            "checked_at": null
+          },
+          {
+            "key": "coal",
+            "label": "Solid fossil fuels",
+            "value": null,
+            "share": null,
+            "period": null,
+            "status": "Unavailable",
+            "notes": "Eurostat combines coal with manufactured gases. Denominator has a source discrepancy or other warning; see total checks.",
+            "source": "",
+            "source_url": "",
+            "api_url": "",
+            "last_success": null,
+            "checked_at": null
+          },
+          {
+            "key": "nuclear",
+            "label": "Nuclear",
+            "value": null,
+            "share": null,
+            "period": null,
+            "status": "Unavailable",
+            "notes": "Eurostat combines nuclear with other fuels. Denominator has a source discrepancy or other warning; see total checks.",
+            "source": "",
+            "source_url": "",
+            "api_url": "",
+            "last_success": null,
+            "checked_at": null
+          },
+          {
+            "key": "other",
+            "label": "Other",
+            "value": null,
+            "share": null,
+            "status": "Unavailable",
+            "notes": "Not calculated: categories are incomplete, use different periods, or exceed the total."
+          }
+        ],
+        "source": "Eurostat",
+        "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_inf_epc/default/table?lang=en",
+        "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_inf_epc?siec=TOTAL&plant_tec=CAP_NET_ELC&operator=TOTAL&unit=MW&geo=NL&lastTimePeriod=8",
+        "checked_at": "2026-12-17T12:17:53.412Z",
+        "last_success": "2026-12-17T12:17:53.412Z",
+        "status": "Incomplete",
+        "notes": "Net maximum capacity; fuel-firing capability and combined-fuel categories do not match fuel actually used in generation. Gas, nuclear and coal capacity cannot be separated reliably. Selection, unit conversion, heuristic age threshold and numeric validity checked. No independent source comparison performed. More recent periods have no published numeric observation for this selection."
+      }
+    },
+    "EU": {
+      "generation": {
+        "period": "2025",
+        "total": 2873.82098,
+        "unit": "TWh",
+        "items": [
+          {
+            "key": "wind",
+            "label": "Wind",
+            "value": 481.80745,
+            "share": 16.765395386597813,
+            "period": "2025",
+            "status": "Warning",
+            "notes": " Denominator has a source discrepancy or other warning; see total checks.",
+            "source": "Eurostat",
+            "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_peh/default/table?lang=en",
+            "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_bal_peh?nrg_bal=GEP&siec=RA300&unit=GWH&geo=EU27_2020&lastTimePeriod=8",
+            "last_success": "2026-12-17T12:17:53.412Z",
+            "checked_at": "2026-12-17T12:17:53.412Z"
+          },
+          {
+            "key": "solar",
+            "label": "Solar PV",
+            "value": 368.45684,
+            "share": 12.821147961693843,
+            "period": "2025",
+            "status": "Warning",
+            "notes": " Denominator has a source discrepancy or other warning; see total checks.",
+            "source": "Eurostat",
+            "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_peh/default/table?lang=en",
+            "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_bal_peh?nrg_bal=GEP&siec=RA420&unit=GWH&geo=EU27_2020&lastTimePeriod=8",
+            "last_success": "2026-12-17T12:17:53.412Z",
+            "checked_at": "2026-12-17T12:17:53.412Z"
+          },
+          {
+            "key": "gas",
+            "label": "Natural gas",
+            "value": 486.54388,
+            "share": 16.93020836670209,
+            "period": "2025",
+            "status": "Warning",
+            "notes": " Denominator has a source discrepancy or other warning; see total checks.",
+            "source": "Eurostat",
+            "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_peh/default/table?lang=en",
+            "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_bal_peh?nrg_bal=GEP&siec=G3000&unit=GWH&geo=EU27_2020&lastTimePeriod=8",
+            "last_success": "2026-12-17T12:17:53.412Z",
+            "checked_at": "2026-12-17T12:17:53.412Z"
+          },
+          {
+            "key": "coal",
+            "label": "Solid fossil fuels",
+            "value": 265.36224,
+            "share": 9.233777672539643,
+            "period": "2025",
+            "status": "Warning",
+            "notes": " Denominator has a source discrepancy or other warning; see total checks.",
+            "source": "Eurostat",
+            "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_peh/default/table?lang=en",
+            "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_bal_peh?nrg_bal=GEP&siec=C0000X0350-0370&unit=GWH&geo=EU27_2020&lastTimePeriod=8",
+            "last_success": "2026-12-17T12:17:53.412Z",
+            "checked_at": "2026-12-17T12:17:53.412Z"
+          },
+          {
+            "key": "nuclear",
+            "label": "Nuclear",
+            "value": 653.44359,
+            "share": 22.737797327932373,
+            "period": "2025",
+            "status": "Warning",
+            "notes": " Denominator has a source discrepancy or other warning; see total checks.",
+            "source": "Eurostat",
+            "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_peh/default/table?lang=en",
+            "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_bal_peh?nrg_bal=GEP&siec=N900H&unit=GWH&geo=EU27_2020&lastTimePeriod=8",
+            "last_success": "2026-12-17T12:17:53.412Z",
+            "checked_at": "2026-12-17T12:17:53.412Z"
+          },
+          {
+            "key": "other",
+            "label": "Other",
+            "value": 618.2069799999999,
+            "share": 21.511673284534233,
+            "status": "Warning",
+            "notes": "Residual after the listed categories; includes all other sources."
+          }
+        ],
+        "source": "Eurostat",
+        "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_peh/default/table?lang=en",
+        "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_bal_peh?nrg_bal=GEP&siec=TOTAL&unit=GWH&geo=EU27_2020&lastTimePeriod=8",
+        "checked_at": "2026-12-17T12:17:53.412Z",
+        "last_success": "2026-12-17T12:17:53.412Z",
+        "status": "Warning",
+        "notes": "Gross generation by source; solar is photovoltaic and coal is solid fossil fuels. Selection, unit conversion, heuristic age threshold and numeric validity checked. No independent source comparison performed.  Component sum check: passed (2255.614 versus 2873.821 TWh; tolerance 2.874). Eurostat dataset comparison unavailable: Matching period or value unavailable."
+      },
+      "capacity": {
+        "period": "2024",
+        "total": 1173.23512,
+        "unit": "GW",
+        "items": [
+          {
+            "key": "wind",
+            "label": "Wind",
+            "value": 231.14618,
+            "share": 19.701607636839235,
+            "period": "2024",
+            "status": "Warning",
+            "notes": " Denominator has a source discrepancy or other warning; see total checks.",
+            "source": "Eurostat",
+            "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_inf_epc/default/table?lang=en",
+            "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_inf_epc?siec=RA300&plant_tec=CAP_NET_ELC&operator=TOTAL&unit=MW&geo=EU27_2020&lastTimePeriod=8",
+            "last_success": "2026-12-17T12:17:53.412Z",
+            "checked_at": "2026-12-17T12:17:53.412Z"
+          },
+          {
+            "key": "solar",
+            "label": "Solar PV",
+            "value": 309.49907,
+            "share": 26.37996977110607,
+            "period": "2024",
+            "status": "Warning",
+            "notes": " Denominator has a source discrepancy or other warning; see total checks.",
+            "source": "Eurostat",
+            "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_inf_epc/default/table?lang=en",
+            "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_inf_epc?siec=RA420&plant_tec=CAP_NET_ELC&operator=TOTAL&unit=MW&geo=EU27_2020&lastTimePeriod=8",
+            "last_success": "2026-12-17T12:17:53.412Z",
+            "checked_at": "2026-12-17T12:17:53.412Z"
+          },
+          {
+            "key": "gas",
+            "label": "Natural gas",
+            "value": null,
+            "share": null,
+            "period": null,
+            "status": "Unavailable",
+            "notes": "Fuel-firing capability and multi-fuel plants prevent a comparable breakdown. Denominator has a source discrepancy or other warning; see total checks.",
+            "source": "",
+            "source_url": "",
+            "api_url": "",
+            "last_success": null,
+            "checked_at": null
+          },
+          {
+            "key": "coal",
+            "label": "Solid fossil fuels",
+            "value": null,
+            "share": null,
+            "period": null,
+            "status": "Unavailable",
+            "notes": "Eurostat combines coal with manufactured gases. Denominator has a source discrepancy or other warning; see total checks.",
+            "source": "",
+            "source_url": "",
+            "api_url": "",
+            "last_success": null,
+            "checked_at": null
+          },
+          {
+            "key": "nuclear",
+            "label": "Nuclear",
+            "value": null,
+            "share": null,
+            "period": null,
+            "status": "Unavailable",
+            "notes": "Eurostat combines nuclear with other fuels. Denominator has a source discrepancy or other warning; see total checks.",
+            "source": "",
+            "source_url": "",
+            "api_url": "",
+            "last_success": null,
+            "checked_at": null
+          },
+          {
+            "key": "other",
+            "label": "Other",
+            "value": null,
+            "share": null,
+            "status": "Unavailable",
+            "notes": "Not calculated: categories are incomplete, use different periods, or exceed the total."
+          }
+        ],
+        "source": "Eurostat",
+        "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_inf_epc/default/table?lang=en",
+        "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_inf_epc?siec=TOTAL&plant_tec=CAP_NET_ELC&operator=TOTAL&unit=MW&geo=EU27_2020&lastTimePeriod=8",
+        "checked_at": "2026-12-17T12:17:53.412Z",
+        "last_success": "2026-12-17T12:17:53.412Z",
+        "status": "Incomplete",
+        "notes": "Net maximum capacity; fuel-firing capability and combined-fuel categories do not match fuel actually used in generation. Gas, nuclear and coal capacity cannot be separated reliably. Selection, unit conversion, heuristic age threshold and numeric validity checked. No independent source comparison performed. More recent periods have no published numeric observation for this selection."
+      }
+    }
+  }
+}
