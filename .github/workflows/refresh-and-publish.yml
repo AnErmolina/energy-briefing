@@ -34,7 +34,7 @@ jobs:
       - name: Prepare site
         run: |
           mkdir -p _site
-          cp index.html app.js style.css data.json _site/
+          cp index.html app.js charts.js style.css data.json _site/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
