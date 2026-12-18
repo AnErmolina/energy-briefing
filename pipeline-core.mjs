@@ -1,3 +1,4 @@
+import {fetchGridReliability, fetchGridQueue} from './grid-source.mjs';
 export async function refresh(previous={metrics:[]}) {
 const now=new Date().toISOString();
 const specs=[
@@ -13,6 +14,10 @@ const specs=[
  ['solar','Solar photovoltaic generation','Electricity mix','Annual gross electricity production from solar photovoltaics.','TWh','nrg_bal_peh',{nrg_bal:'GEP',siec:'RA420',unit:'GWH'},0.001],
  ['gasgen','Gas electricity generation','Electricity mix','Annual gross electricity production from natural gas.','TWh','nrg_bal_peh',{nrg_bal:'GEP',siec:'G3000',unit:'GWH'},0.001],
  ['coalgen','Solid fossil electricity generation','Electricity mix','Annual gross electricity production from solid fossil fuels.','TWh','nrg_bal_peh',{nrg_bal:'GEP',siec:'C0000X0350-0370',unit:'GWH'},0.001],
+ ['monthwind','Monthly net wind generation','Generation trends','Monthly net electricity generated from wind, after power plant own use. Not directly comparable with annual gross generation.','TWh','nrg_cb_pem',{siec:'RA300',unit:'GWH'},0.001],
+ ['monthsolar','Monthly net solar PV generation','Generation trends','Monthly net electricity generated from solar PV, after power plant own use.','TWh','nrg_cb_pem',{siec:'RA420',unit:'GWH'},0.001],
+ ['monthgas','Monthly net natural gas generation','Generation trends','Monthly net electricity generated from natural gas, after power plant own use.','TWh','nrg_cb_pem',{siec:'G3000',unit:'GWH'},0.001],
+ ['monthtotal','Monthly net electricity generation','Generation trends','Monthly total net electricity generation, after power plant own use. Not directly comparable with annual gross generation.','TWh','nrg_cb_pem',{siec:'TOTAL',unit:'GWH'},0.001],
  ['gasdemand','Natural gas consumption','Gas','Monthly observed inland consumption in energy units, using gross calorific value.','TWh','nrg_cb_gasm',{nrg_bal:'IC_OBS',siec:'G3000',unit:'TJ_GCV'},1/3600],
  ['nuclear','Nuclear electricity generation','Electricity mix','Annual gross electricity production from nuclear heat.','TWh','nrg_bal_peh',{nrg_bal:'GEP',siec:'N900H',unit:'GWH'},0.001],
  ['windcapacity','Wind capacity','Capacity','Net maximum electrical capacity of wind installations at year end.','GW','nrg_inf_epc',{siec:'RA300',plant_tec:'CAP_NET_ELC',operator:'TOTAL',unit:'MW'},0.001],
@@ -27,7 +32,7 @@ const specs=[
 
 async function get(spec,region){
  const [id,title,category,description,unit,dataset,params,factor]=spec;
- const query=new URLSearchParams({...params,geo:region==='EU'?'EU27_2020':'NL',lastTimePeriod:'8'});
+ const query=new URLSearchParams({...params,geo:region==='EU'?'EU27_2020':'NL',lastTimePeriod:dataset==='nrg_cb_pem'?'36':'8'});
  const api=`https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/${dataset}?${query}`;
  const source_url=`https://ec.europa.eu/eurostat/databrowser/view/${dataset}/default/table?lang=en`;
  if(region==='EU' && ['imports','exports'].includes(id)) return {value:null,period:null,status:'Unavailable',source:'Eurostat',source_url,checked_at:now,last_attempt:now,last_success:null,flags:'',history:[],qa:'EU aggregate trade scope is not verified; no value displayed.'};
@@ -124,5 +129,6 @@ for(const region of ['NL','EU']){
  };
  mix[region]={generation:make('generation','generation',[['wind','Wind','wind'],['solar','Solar PV','solar'],['gas','Natural gas','gasgen'],['coal','Solid fossil fuels','coalgen'],['nuclear','Nuclear','nuclear']],'TWh'),capacity:make('capacity','totalcapacity',[['wind','Wind','windcapacity'],['solar','Solar PV','solarcapacity'],['gas','Natural gas','gascapacity'],['coal','Coal and manufactured gases','coalcapacity'],['nuclear','Nuclear fuels and other fuels n.e.c.','nuclearcapacity']],'GW')};
 }
-return {updated_at:now,metrics,mix};
+const [reliability,queue]=await Promise.all([fetchGridReliability(),fetchGridQueue()]);
+return {updated_at:now,metrics,mix,grid:{NL:{reliability,queue}}};
 }
